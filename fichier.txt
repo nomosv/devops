@@ -1,6 +1,3 @@
-"Ligne initiale" 
-<<<<<<< HEAD
-Modification depuis branche-1 
-=======
-Modification depuis branche-2 
->>>>>>> branche-2
+"Ligne initiale"
+Modification depuis branche-1
+Modification depuis branche-2
